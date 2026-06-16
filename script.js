@@ -1,6 +1,7 @@
 let currentplayer = 'x'
 let arr = Array(9).fill(null)
 
+
 function checkwinner(){
     if(
        (arr[0] && arr[0] === arr[1] && arr[1] === arr[2]) ||
@@ -32,4 +33,8 @@ function handleclick(el){
     currentplayer = currentplayer === "x"? "0":"x"
 
 
+}
+
+function resetGame(){
+    location.reload();
 }
