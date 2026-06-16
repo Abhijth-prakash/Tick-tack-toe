@@ -74,3 +74,44 @@ button:hover {
   background: #555;
   transform: translateY(-2px);
 }
+.result-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f4f4f4;
+  gap: 20px;
+}
+
+.result-container h1 {
+  font-size: 3rem;
+  color: #333;
+  text-align: center;
+  animation: pop 0.5s ease;
+}
+
+.result-container button {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 10px;
+  background: #333;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.result-container button:hover {
+  background: #555;
+  transform: scale(1.05);
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}

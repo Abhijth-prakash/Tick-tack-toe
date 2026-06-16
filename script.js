@@ -15,12 +15,17 @@ function checkwinner(){
        (arr[0] && arr[0] === arr[4] && arr[4] === arr[8]) ||
        (arr[2] && arr[2] === arr[4] && arr[4] === arr[6])
     ) {
-        document.write(`winner is ${currentplayer}`)
+        if(currentplayer==="x"){
+            showResult("🏆 Winner is Player 1 (X)");
+        }else{
+            showResult("🏆 Winner is Player 2 (O)");
+        }
+        
         return
     }
 
     if(!arr.some(cell=> cell === null)){
-        document.write('it is a draw')
+        showResult("🤝 It's a Draw!");
     }
 }
 function handleclick(el){
@@ -37,4 +42,13 @@ function handleclick(el){
 
 function resetGame(){
     location.reload();
+}
+
+function showResult(message) {
+    document.body.innerHTML = `
+        <div class="result-container">
+            <h1>${message}</h1>
+            <button onclick="resetGame()">Play Again</button>
+        </div>
+    `;
 }
