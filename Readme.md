@@ -1,71 +1,96 @@
 # 🎮 Tic Tac Toe
 
-A simple Tic Tac Toe game built using HTML, CSS, and JavaScript.
+A simple two-player Tic Tac Toe game built using **HTML**, **CSS**, and **Es6 JavaScript**.
 
-## Features
+## 🚀 Features
 
+- Interactive 3×3 game board
 - Two-player gameplay (X and O)
-- Interactive game board
-- Winner detection
+- Automatic winner detection
 - Draw detection
-- Reset game button
-- Responsive and clean UI
+- Color-coded player moves
+  - 🔴 X = Red
+  - 🔵 O = Blue
+- Winner/Draw result screen
+- Reset game functionality
+- Clean and responsive UI
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
-- JavaScript 
+- JavaScript (ES6)
 
-## Project Structure
+
+## 🧠 Game Logic
+
+The game stores board data in an array:
+
+```js
+let arr = Array(9).fill(null);
+```
+
+The winner is checked after every move using the eight possible winning combinations:
+
+- 3 Horizontal rows
+- 3 Vertical columns
+- 2 Diagonals
+
+When a winner is found:
+- A winner screen is displayed.
+- The winning player is announced.
+
+When no empty cells remain:
+- The game displays a draw message.
+
+## 📸 Screenshots
+
+### Game Board
 
 ```text
-tic-tac-toe/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+X | O | X
+---------
+O | X | O
+---------
+X |   | O
 ```
 
-## How to Run
+### Winner Screen
 
-1. Clone the repository:
+```text
+🏆 Winner is Player 1 (X)
+```
+
+### Draw Screen
+
+```text
+🤝 It's a Draw!
+```
+
+## 🔧 Installation
+
+Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone <your-repository-url>
 ```
 
-2. Open the project folder:
+Navigate to the project:
 
 ```bash
 cd tic-tac-toe
 ```
 
-3. Open `index.html` in your browser.
+Open `index.html` in your browser.
 
-Or use the VS Code Live Server extension.
+Or run it with the VS Code Live Server extension.
 
-## How to Play
-
-1. Player X starts first.
-2. Players take turns clicking empty cells.
-3. The first player to get three marks in a row wins.
-4. If all cells are filled and nobody wins, the game ends in a draw.
-5. Click **Reset Game** to start a new match.
-
-## Screenshots
-
-Add screenshots here if desired.
-
-## Future Improvements
+## 🌟 Future Improvements
 
 - Score tracking
 - Single-player mode (AI)
-- Better animations
 - Sound effects
 - Dark mode
+- Restart without page reload
+- Winning line animation
 
-## Author
-
-Created by Your Name
