@@ -14,11 +14,17 @@ function checkwinner(){
        (arr[0] && arr[0] === arr[4] && arr[4] === arr[8]) ||
        (arr[2] && arr[2] === arr[4] && arr[4] === arr[6])
     ) {
-        console.log(currentplayer)
+        document.write(`winner is ${currentplayer}`)
+        return
+    }
+
+    if(!arr.some(cell=> cell === null)){
+        document.write('it is a draw')
     }
 }
 function handleclick(el){
     const id = Number(el.id)
+    if(arr[id] !== null) return;
     arr[id] = currentplayer
     el.innerHTML  = currentplayer
     el.style.backgroundColor = currentplayer === "x" ? "red" : "blue";
